@@ -10,11 +10,17 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css?v=20260907-site-copy">
   <script src="/site.js?v=20260907-site-copy" defer></script>
+  <link rel="stylesheet" href="/launch-countdown.css?v=20261209">
+  <script src="/launch-countdown.js?v=20261209" defer></script>
 </head>
 <body>
-  <div class="launch-banner" role="status">
-    <strong>Live network launches January 1, 2027.</strong>
-    <span>Public beta testing is open. Test coins have no market value. Wallets and balances will reset before the live launch. <a href="/downloads.html">Download the beta</a>.</span>
+  <div class="launch-banner" aria-label="Live network launch">
+    <div class="launch-details">
+      <strong>Live launch: <time datetime="2027-01-01T17:00:00Z">January 1, 2027 at 17:00 UTC</time></strong>
+      <span class="launch-local-time" data-launch-local-time hidden></span>
+    </div>
+    <div class="launch-countdown" data-launch-countdown role="timer" aria-live="off" hidden></div>
+    <span class="launch-beta-note">Public beta testing is open. Test coins have no market value. Wallets and balances will reset before the live launch. <a href="/downloads.html">Download the beta</a>.</span>
   </div>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
@@ -40,7 +46,7 @@
       <p class="eyebrow">Privacy Policy</p>
       <h1>Privacy Policy</h1>
       <p class="lede">This policy explains what the website and apps may record, and what becomes public when you use the Slithy network.</p>
-      <p class="paper-meta">Effective November 12, 2026</p>
+      <p class="paper-meta">Effective November 24, 2026</p>
     </section>
 
     <article class="paper-body">
@@ -79,6 +85,7 @@
         <h2>6. Cookies, analytics, and outside services</h2>
         <p>Slithy.io does not currently use advertising trackers or analytics scripts, and it does not set advertising cookies.</p>
         <p>The site uses Google Fonts, so your browser may contact Google for font files. Links to Discord and GitHub take you to those services, which have their own terms and privacy policies.</p>
+        <p>The homepage badge loads an image from Chainquiry. Your browser sends Chainquiry your IP address and browser request details when it loads the image, even if you do not click it. Chainquiry may also set or read its own cookies, depending on your browser settings.</p>
         <p>The site does not track your behavior across other websites. Browser Do Not Track signals therefore do not change its current behavior.</p>
       </section>
 

@@ -8,17 +8,23 @@
   <meta name="description" content="Slithy Tove is a CPU-mined cryptocurrency with a public fund for children's literacy. Try the test wallet on Windows or Linux.">
   <title>Slithy Tove | Help kids read</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/styles.css?v=20260907-site-copy">
+  <link rel="stylesheet" href="/styles.css?v=20261124-chainquiry">
   <script src="/feed-data.js?v=20261103-security" defer></script>
   <script src="/treasury.js?v=20261103-security" defer></script>
   <script src="/site.js?v=20260907-site-copy" defer></script>
   <link rel="stylesheet" href="/node-status.css?v=20261112-network">
   <script src="/node-status.js?v=20261112-network" defer></script>
+  <link rel="stylesheet" href="/launch-countdown.css?v=20261209">
+  <script src="/launch-countdown.js?v=20261209" defer></script>
 </head>
 <body>
-  <div class="launch-banner" role="status">
-    <strong>Live network launches January 1, 2027.</strong>
-    <span>Public beta testing is open. Test coins have no market value. Wallets and balances will reset before the live launch. <a href="/downloads.html">Download the beta</a>.</span>
+  <div class="launch-banner" aria-label="Live network launch">
+    <div class="launch-details">
+      <strong>Live launch: <time datetime="2027-01-01T17:00:00Z">January 1, 2027 at 17:00 UTC</time></strong>
+      <span class="launch-local-time" data-launch-local-time hidden></span>
+    </div>
+    <div class="launch-countdown" data-launch-countdown role="timer" aria-live="off" hidden></div>
+    <span class="launch-beta-note">Public beta testing is open. Test coins have no market value. Wallets and balances will reset before the live launch. <a href="/downloads.html">Download the beta</a>.</span>
   </div>
   <a class="skip-link" href="#main">Skip to content</a>
 
@@ -52,6 +58,14 @@
         <div class="hero-actions">
           <a class="button" href="/downloads.html">Get the test wallet</a>
           <span class="ticker">SLTHY <small>Slithy Tove</small></span>
+        </div>
+        <div class="project-listing">
+          <a href="https://chainquiry.com/projects/slithy-tove/" target="_blank" rel="noopener" referrerpolicy="no-referrer" aria-label="View Slithy Tove on Chainquiry (opens in a new tab)" style="display:inline-block;max-width:100%;line-height:0;">
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="https://chainquiry.com/?cqbh_badge=1&amp;v=1.2.1-378482bb&amp;theme=dark&amp;size=standard&amp;motion=still">
+              <img decoding="async" referrerpolicy="no-referrer" src="https://chainquiry.com/?cqbh_badge=1&amp;v=1.2.1-378482bb&amp;theme=dark&amp;size=standard&amp;motion=subtle" alt="Listed on Chainquiry" width="288" height="72" style="display:block;max-width:100%;height:auto;border:0;">
+            </picture>
+          </a>
         </div>
       </div>
 

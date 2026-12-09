@@ -20,8 +20,18 @@
   <link rel="stylesheet" href="/styles.css?v=20260907-site-copy">
   <link rel="stylesheet" href="/press-kit/press-kit.css?v=20261117">
   <script src="/site.js?v=20260907-site-copy" defer></script>
+  <link rel="stylesheet" href="/launch-countdown.css?v=20261209">
+  <script src="/launch-countdown.js?v=20261209" defer></script>
 </head>
 <body>
+  <div class="launch-banner" aria-label="Live network launch">
+    <div class="launch-details">
+      <strong>Live launch: <time datetime="2027-01-01T17:00:00Z">January 1, 2027 at 17:00 UTC</time></strong>
+      <span class="launch-local-time" data-launch-local-time hidden></span>
+    </div>
+    <div class="launch-countdown" data-launch-countdown role="timer" aria-live="off" hidden></div>
+    <span class="launch-beta-note">Public beta testing is open. Test coins have no market value. Wallets and balances will reset before the live launch. <a href="/downloads.html">Download the beta</a>.</span>
+  </div>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <a class="brand" href="/" aria-label="Slithy Tove home">
@@ -113,7 +123,7 @@
           <div><dt>Block target</dt><dd>2 minutes on average</dd></div>
           <div><dt>Starting reward</dt><dd>10 SLTHY: 9 for the miner, 1 for the literacy treasury. Fees go to the miner.</dd></div>
           <div><dt>Launch plan</dt><dd>No premine or private sale</dd></div>
-          <div><dt>Live launch date</dt><dd>January 1, 2027. Confirmed date; exact start time to be announced.</dd></div>
+          <div><dt>Live launch</dt><dd>January 1, 2027 at 17:00 UTC (noon Eastern). Final checks come before mining opens.</dd></div>
         </dl>
       </div>
     </section>

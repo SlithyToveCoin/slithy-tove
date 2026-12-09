@@ -80,6 +80,10 @@
     "sha256": "12e08f36bced6f23cd78f7227677e028c2f2e02ad129c39d1df93afffe4efae3"
   },
   {
+    "path": "Desktop/Slithy Tove/Slithy Tove/Form1.LaunchCountdown.cs",
+    "sha256": "ab06578b549ef479e46556266b9a21444e69cbbeefe5521b0dc1a176890b1b01"
+  },
+  {
     "path": "Desktop/Slithy Tove/Slithy Tove/Form1.MiningLayout.cs",
     "sha256": "3098cc99ece3ce90f12d673815d1dfec8bb76d9a0f1156f61b9b60f78562be30"
   },
@@ -93,11 +97,23 @@
   },
   {
     "path": "Desktop/Slithy Tove/Slithy Tove/Form1.cs",
-    "sha256": "810db138b33447f21a7ace717fdcd8f7af01b6d305701a0a665e8c0efd12e435"
+    "sha256": "aac8547531d633522705933a05534552f7d9430eab80ce4538101332fdde1760"
   },
   {
     "path": "Desktop/Slithy Tove/Slithy Tove/Form1.resx",
     "sha256": "f183100edce86a04124c582d4771ce6d740b65eca31efeca5eb82ec5d435ffdc"
+  },
+  {
+    "path": "Desktop/Slithy Tove/Slithy Tove/LaunchCountdown.cs",
+    "sha256": "16f6b532bd60f2e3ac90ecda363d74b01824f013bf88f546532fecbf61a17ff2"
+  },
+  {
+    "path": "Desktop/Slithy Tove/Slithy Tove/LaunchCountdownSelfTest.cs",
+    "sha256": "a9a89b45933522617b2d59946d0f9218f20db9329e0b2be5cfbde706716b045a"
+  },
+  {
+    "path": "Desktop/Slithy Tove/Slithy Tove/LaunchCountdownStrip.cs",
+    "sha256": "92874e30f976240c051fdf28e6a451a47ed9c974cef70c868c99a77f78b580f2"
   },
   {
     "path": "Desktop/Slithy Tove/Slithy Tove/LoadingProgressTrack.cs",
@@ -125,7 +141,7 @@
   },
   {
     "path": "Desktop/Slithy Tove/Slithy Tove/Program.cs",
-    "sha256": "526144a68c73618303319f1eb27aa7be95c134018a9c5a4ff0ae12e5aa87363d"
+    "sha256": "0939db34680510efe6e58e03c7e017e26f6206cc0824130f736e1cc7d9b48ff5"
   },
   {
     "path": "Desktop/Slithy Tove/Slithy Tove/PublicNodeRpcSelfTest.cs",
@@ -193,7 +209,7 @@
   },
   {
     "path": "Desktop/Slithy Tove/Slithy Tove/Slithy Tove.csproj",
-    "sha256": "4c248e76b865ed73f48b40a07e93677e598b431a24a30d0bf854681e62ed498c"
+    "sha256": "5981e7ff41062142453428a4e2dcff6a81f0200035f2b88452f98a0e82d795dd"
   },
   {
     "path": "Desktop/Slithy Tove/Slithy Tove/SlithySeedPhrase.cs",
@@ -205,7 +221,7 @@
   },
   {
     "path": "Desktop/Slithy Tove/Slithy Tove/TermsAcceptanceStore.cs",
-    "sha256": "b253f27bff57289c07a06ca2aab29e3e5a424259960f7f1e3077bd51e096bc2d"
+    "sha256": "d85dbaafa3e44f2e3ca7656732415ae94b8dccf1afe005436d5eab3779af8e43"
   },
   {
     "path": "Desktop/Slithy Tove/Slithy Tove/TermsDialog.Designer.cs",
@@ -332,6 +348,14 @@
     "sha256": "c40cad055f50b07036fcc3261f7fe416612771c941caeb0debf2afb823df9cc7"
   },
   {
+    "path": "Desktop/Slithy.Linux/LaunchCountdown.cs",
+    "sha256": "fd2a3d45cf30107cd535d34d21910e018c234e6a342f0e3026df5d159973dac4"
+  },
+  {
+    "path": "Desktop/Slithy.Linux/LaunchCountdownSelfTest.cs",
+    "sha256": "d02b0172896218b03be2a906f94341088a1f16ea629af4df801aa9d049ba5b65"
+  },
+  {
     "path": "Desktop/Slithy.Linux/LinuxGuiUpdateInstaller.cs",
     "sha256": "b46f204ab2de67061523bfed5545485e79582f7929eb536f47c3d4e9b242d893"
   },
@@ -364,6 +388,10 @@
     "sha256": "aa875b100560457bc3b4c0bd67830e8c6694f4fdaf3d624f484d883e9be068d5"
   },
   {
+    "path": "Desktop/Slithy.Linux/MainWindow.LaunchCountdown.cs",
+    "sha256": "3c815186ee2ca8edbfc9805027c631767ca64d4552bcae684411dab46c236681"
+  },
+  {
     "path": "Desktop/Slithy.Linux/MainWindow.Updates.cs",
     "sha256": "1b466867e6eea4f930e7a4679684f2a16843e4ad538b8c8e9111f1d1b2275aba"
   },
@@ -373,15 +401,15 @@
   },
   {
     "path": "Desktop/Slithy.Linux/MainWindow.cs",
-    "sha256": "f67630e5dca7ac33205f2faef35ba4d5fd4ab328910dfa20289295dde2d3a6ea"
+    "sha256": "8e777528ed9a324e8b8323539b8b022660e116d7354ad6552c7333c1e10ebf8f"
   },
   {
     "path": "Desktop/Slithy.Linux/Program.cs",
-    "sha256": "93bc873eb6327bead2efa3a055bd9722d85a18c0503136e3ba8e8115f8d8f047"
+    "sha256": "b01513f3d812cf7fdd037a6b7b428c53b1c3c6d162fbd9ac074d3f112e9dfd81"
   },
   {
     "path": "Desktop/Slithy.Linux/Slithy.Linux.csproj",
-    "sha256": "b6cbec01ad3f5291cdf1b561ab4990891f9be98d9095f75a75be1d26f11f0416"
+    "sha256": "7dcb25374a5fa07c42b794e2585b2351014bce708b6f6cd258f4cbfb436373a2"
   },
   {
     "path": "Desktop/Slithy.Linux/UiMiningStatusSelfTest.cs",
@@ -12141,7 +12169,7 @@
   },
   {
     "path": "docs/LAUNCH.md",
-    "sha256": "8c6bb695399fb581d04553a3f429bb1c65217b85002576373e366f64207199ac"
+    "sha256": "ab9746cb49c8d79b6245822d54951b668ddfb3cc3024f58265d6b364870e4ed0"
   },
   {
     "path": "docs/LINUX-GUI-PREVIEW.md",
@@ -12182,6 +12210,10 @@
   {
     "path": "docs/RELEASE-0.1.51.md",
     "sha256": "6c78771c477fb07d014c4b95b5a667830006f68daa259e08561250ac3ec9d003"
+  },
+  {
+    "path": "docs/RELEASE-0.1.52.md",
+    "sha256": "7689e6c011b95b871f6f899a3b869a60495e094c23d45d8c763cc017e07f4387"
   },
   {
     "path": "docs/RELEASE-TESTING.md",
@@ -12277,7 +12309,7 @@
   },
   {
     "path": "licenses/BETA-TERMS.txt",
-    "sha256": "9a3c1b5f0543a20e6b2dfbfa8c9db9b758e1391fc3f57a5211fe11bfe571a4e7"
+    "sha256": "ea2cb25b94a00fd32147b34c1d5f757445109cd15210183124df790a66b698d2"
   },
   {
     "path": "licenses/DOTNET-LICENSE.txt",
@@ -12285,7 +12317,7 @@
   },
   {
     "path": "licenses/DOTNET-NOTICES.md",
-    "sha256": "a7f6fa874365129201b4afd6607d7e49ba165c821dfaa87efeb46f638d533343"
+    "sha256": "3837def6039b175dbebb35075b8eda604eab8f0ad5ff94aa5d16c92b45a383b8"
   },
   {
     "path": "licenses/DOTNET-THIRD-PARTY-NOTICES.txt",
@@ -12365,19 +12397,19 @@
   },
   {
     "path": "site/about.html",
-    "sha256": "d9c6d094e07215efcdc0a65eec15d05850d7cdfa5d5b2e797658a7b7f8d688bd"
+    "sha256": "a614582f55b3342c9c186de78ad440fb0843985fdea55d3f30dd9371da8cf6d1"
   },
   {
     "path": "site/beta-testing.html",
-    "sha256": "f28550807be42043cf9c2e1570170bb02e5bea9cf1da230d2ff295503282b97f"
+    "sha256": "63579a00d0d897a2368c258a6e114608bbca580068a388d69402712bab00f2b4"
   },
   {
     "path": "site/bug-report.html",
-    "sha256": "9de040b097d99b1b683e7eb8f4d65ecddfa504eb29d1c9b4357bfcee49bfd1b7"
+    "sha256": "2fc842a565ef46b48569c892145ac7e13ff08dce983e65d3502ca6800073fcd4"
   },
   {
     "path": "site/community.html",
-    "sha256": "49d8607cfeba95f06484c0777ef50220f47c62d52e83438699174a5f5df1b275"
+    "sha256": "462b1f2e988306eafcbf4157096ddfe843bc4cb1835d41427f45a3093d558338"
   },
   {
     "path": "site/data/explorer.json",
@@ -12393,11 +12425,11 @@
   },
   {
     "path": "site/download.html",
-    "sha256": "9ecb6cf4a76d4ef4d1ab5071e43476fb7d953a7e5a01c4e55580ddeec94bb265"
+    "sha256": "208ff072ebee14efe15e8220d46731b599fcab91f80e049f331a23a6b9b2c3ae"
   },
   {
     "path": "site/downloads.html",
-    "sha256": "221297ade5bf6050bb52301a00166203bd945c56fb912e31ecea91f5ea02c3e5"
+    "sha256": "ef16db4e549b96b0f70dec4f58b281bf6c3eb2f93ae8b5a840f7fe729767a25d"
   },
   {
     "path": "site/downloads/SHA256SUMS.txt",
@@ -12541,7 +12573,7 @@
   },
   {
     "path": "site/explorer.html",
-    "sha256": "a8ed4235b4034f70d61904e2d4f97a10ce79bc1eb01b29f1bf8f291a287d3b31"
+    "sha256": "7489ae250153bb682c82011e25436f04409b4d20bd195cb24faf50c102e7ec46"
   },
   {
     "path": "site/explorer.js",
@@ -12557,15 +12589,15 @@
   },
   {
     "path": "site/guide.html",
-    "sha256": "d5c9c39df12fa44ffb51c52f72f2e369298856625a3aa75385191faed98f5830"
+    "sha256": "21290f61003b2a1f8dd2041a5357de3cca953c37c0745be9aae649eb4f6378d8"
   },
   {
     "path": "site/home-full.html",
-    "sha256": "cbb3e45a302a79d6f31b6e41a38813feb1d4953fd6f706dc8ec98d235df1374a"
+    "sha256": "1dde4157da9148d726df19187b6f9a04ea7ce663fa4b2fc1a00d83e64d55a445"
   },
   {
     "path": "site/index.html",
-    "sha256": "1151189a69c0d98305734f3b0a14ec405c17acc4c770b1cddc71265b3b2b43eb"
+    "sha256": "70c9a9760e695054ba808aa6bb2ed7d532f54f3f34eabc42fdcbf9045e6889ee"
   },
   {
     "path": "site/install/linux/README.txt",
@@ -12573,7 +12605,7 @@
   },
   {
     "path": "site/install/linux/slithy",
-    "sha256": "b00b82e5603d4bccd5b5b2c3e503dfbb6739c9a1f34b5c87cb15232f2ab433da"
+    "sha256": "0b875f85d24b113e5024d53f6d64c4d69d54feb4b94fa775b18ce61ea0a2d8e8"
   },
   {
     "path": "site/install/linux/slithy-common.sh",
@@ -12600,6 +12632,14 @@
     "sha256": "0abcd30eae243561244eb156cdf8f9b23785c21bd47d31fced805ddd0326b413"
   },
   {
+    "path": "site/launch-countdown.css",
+    "sha256": "3bdcf7721d01f19079ff027e335cb3702c0de73535c81382a3b7318a233aed54"
+  },
+  {
+    "path": "site/launch-countdown.js",
+    "sha256": "f71e3ac181ccb17eb5c2d9664db93bf089d8ead1132d9ef24c68b9472c47d84f"
+  },
+  {
     "path": "site/node-status.css",
     "sha256": "e73b3bea3b2e6b7754cc448eebdb9cd88f375e9fd5030f0c843a98cc0493aa0d"
   },
@@ -12609,23 +12649,23 @@
   },
   {
     "path": "site/nodes.html",
-    "sha256": "b105afbfbeb2c7a3d0d40ea3d3864501b37a1bc18bb7aaaabaff63e27c252439"
+    "sha256": "710b56b2ffeb2d241ef46b6071302f44989dea59d5658c6a8f985fe7d0e73b73"
   },
   {
     "path": "site/press-kit/README.txt",
-    "sha256": "33268abea880b7b4c994c48eeaf285bcabd6aa1ea95fdc1f52a791d016d324d5"
+    "sha256": "9e1dfea4898c1445c770e25740f565a63411bf0c06d6f1fc0d4eef04ade65b44"
   },
   {
     "path": "site/press-kit/SHA256SUMS.txt",
-    "sha256": "c0a0e55b150600cb2c1537de033e461052fc39059e0ad81d2712cffadd91d110"
+    "sha256": "2fb1e1de236408e86ca0f586aed1d4ade8368b691a7bd5d934eb08bef85f6531"
   },
   {
     "path": "site/press-kit/assets.json",
-    "sha256": "ac08cbb06731a798a7a4001556c8f4d5751bf97c470b4c2405ed8e6f8ce58e57"
+    "sha256": "2fc521c3ff2cd7b049ad462973b219760c92c307c48f6dd0e8eb2d684dfab01b"
   },
   {
     "path": "site/press-kit/index.html",
-    "sha256": "7cdd03cc3b3fdadfa654a2e2ccb3623679d2cabf761899f2d7beaf05ba1afd3a"
+    "sha256": "19ec3e37621631e951dbbea8e3a15c0e9d8b7bec78e83f6fcaed90fb19bf0ac6"
   },
   {
     "path": "site/press-kit/logos/slithy-tove-logo-1024.png",
@@ -12681,7 +12721,11 @@
   },
   {
     "path": "site/press-kit/slithy-tove-facts.txt",
-    "sha256": "22840ea0dee423ba894a9ecbdb75b76a6cf55328ed255a383799aba419a02d20"
+    "sha256": "9d4f62ed504c3f7a4ace2e5d339a9d067a74bde292581235e6256627c04b6b74"
+  },
+  {
+    "path": "site/press-kit/slithy-tove-press-kit.zip",
+    "sha256": "2af1e14c1f3acf13035abca9281f2962aafb10b3c659151362682ee341f770da"
   },
   {
     "path": "site/press-kit/social/slithy-tove-beta-card.png",
@@ -12689,7 +12733,7 @@
   },
   {
     "path": "site/privacy.html",
-    "sha256": "68938a584a46e346e6b48b51e68eafa04c264d882d3c94b6b04a3e3931ba9407"
+    "sha256": "06e1816bc1826e0cd1af3bd9b89f8e37e4aca6142cde4f1cc53c02695155d7f2"
   },
   {
     "path": "site/robots.txt",
@@ -12701,15 +12745,15 @@
   },
   {
     "path": "site/styles.css",
-    "sha256": "838d676deed8a0305804e27365e2b5062fb5c32aafd4605cf29f22bdcebd6838"
+    "sha256": "4bbcea3baef348f7605f9c94414bd37f14cade9d8138259f45ab034f17268630"
   },
   {
     "path": "site/terms.html",
-    "sha256": "54739769842db015660cec16efe60cf272e9e3af0105d069a148fe339ad410f5"
+    "sha256": "3bd884297dd93fcdd808773c02af4d4ccc3be020f45cb1af8a8b086af5ad0da9"
   },
   {
     "path": "site/treasury.html",
-    "sha256": "240cee51e4319e694789599ed5dd086eb7ad1a30c39b02c578b39ebaa1cddd1d"
+    "sha256": "dfcc70ddbd5ad5248459be09fa441ecaefbf6685f356823d903603d1eba3cb0d"
   },
   {
     "path": "site/treasury.js",
@@ -12741,7 +12785,7 @@
   },
   {
     "path": "site/whitepaper.html",
-    "sha256": "3b33c2de7db4a6654cbfee0d5fd4c0d51c3f86b6599ab354efbb12da848f82e8"
+    "sha256": "01a33e01fe8a14478d847c7ee93dcf5dfec2e654046e5ed98a02815b03b1f70a"
   },
   {
     "path": "tests/diagnostic-log/DiagnosticLogTests.csproj",
@@ -12996,16 +13040,24 @@
     "sha256": "0112638ab05cd673c38dbd8f1c482594f36666a57cfb50d7f32a53033773c14f"
   },
   {
+    "path": "tests/site/launch-countdown.test.cjs",
+    "sha256": "c1d0074811acfb820cc22331d4803fbb57b821ce2217fe1c6402979cbd903fc9"
+  },
+  {
     "path": "tests/site/launch-date.test.cjs",
-    "sha256": "0daa8fafab050a857640a4315e2aadf81e4dfb153dd0e130562d8120c6a27c78"
+    "sha256": "ad8c89b8ad0a49e484ccdef8a7a98fe0bc66f9b9ead595dd1c121cc251c8a3ca"
   },
   {
     "path": "tests/site/network-summary.test.cjs",
     "sha256": "b23bccd483927aa2ec5f6a17d2ac8797cc4bc8f322afddf280008b184210a2fa"
   },
   {
+    "path": "tests/site/project-listing.test.cjs",
+    "sha256": "3556965e6e290af86f11efbf55f0b00679562fddb036f4f7cb57318c56e627d9"
+  },
+  {
     "path": "tests/terms/Program.cs",
-    "sha256": "efcdfa415e6c89f9e4fa6255dee29003b00bb8f60db22f69ee5600fa6ed6f02a"
+    "sha256": "df275b4702c00d5b550002766d6165f9b4271481fc88258aa181d07e9ba94455"
   },
   {
     "path": "tests/terms/TermsTests.csproj",
@@ -13013,7 +13065,7 @@
   },
   {
     "path": "tests/terms/linux-terms-test.py",
-    "sha256": "873c89ed1d17c77c00ebc3d06f9f50fb74946490c33a328ac17e6b3e007f85a3"
+    "sha256": "c3dca37cf6beaa890acfdfa21d199de71cb8e797c11691df6c5c63b6231f5a56"
   },
   {
     "path": "tests/wallet-features/Program.cs",

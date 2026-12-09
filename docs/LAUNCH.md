@@ -1,6 +1,6 @@
 # Slithy Tove live launch
 
-The live network launches on **January 1, 2027**. This is the confirmed launch date. The exact start time in UTC will be announced before launch.
+The live launch begins **January 1, 2027 at 17:00 UTC**, which is noon Eastern. Final checks and the release of the launch file come before mining opens. The countdown marks the start of that process, not a promise that the first block will arrive at exactly 17:00.
 
 The Windows and Linux downloads currently use the public test network. Test coins have no market value. The test chain and balances will reset before the live launch, and testers should expect to create new wallets. Test coins will not convert into live coins.
 
@@ -8,7 +8,7 @@ The launch plan has no premine or private sale. Official project nodes check and
 
 ## Earlier launch dates
 
-This announcement, updated November 17, 2026, replaces the dates in earlier beta release notes. Existing signed beta downloads are unchanged. The launch date in their bundled terms will be updated in the next regular app release.
+This announcement, updated December 9, 2026, replaces the dates in earlier beta release notes. Windows 0.1.52 and Linux GUI 0.1.52-beta.1 include the countdown and the confirmed launch time in their bundled terms. These remain test-network apps and do not switch networks when the timer reaches zero.
 
 ## Links
 

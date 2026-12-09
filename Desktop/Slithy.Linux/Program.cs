@@ -29,6 +29,12 @@ internal static class Program
             return LinuxRuntimeSelfTest.RunAsync().GetAwaiter().GetResult();
         }
         if (args.Contains("--integration-test")) return IntegrationSelfTest.RunAsync().GetAwaiter().GetResult();
+        if (args.Contains("--launch-countdown-test"))
+        {
+            Preview = true;
+            Build().UseHeadless(new AvaloniaHeadlessPlatformOptions { UseHeadlessDrawing = false }).SetupWithoutStarting();
+            return LaunchCountdownSelfTest.Run(args);
+        }
         if (args.Contains("--installer-ui-test"))
         {
             Build().UseHeadless(new AvaloniaHeadlessPlatformOptions { UseHeadlessDrawing = false }).SetupWithoutStarting();

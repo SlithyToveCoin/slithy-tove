@@ -1,6 +1,6 @@
 SLITHY TOVE
 Project facts and descriptions
-Updated November 17, 2026
+Updated December 9, 2026
 https://slithy.io/press-kit/
 
 SHORT DESCRIPTION
@@ -19,7 +19,7 @@ CS Idea Labs LLC publishes the software and operates the official website and se
 
 Slithy Tove is currently on a public test network. Test coins have no market value. The test chain and balances will reset before launch, and testers should expect to create new wallets. Test balances will not convert into live coins or give a claim to future coins.
 
-The live network launches on January 1, 2027. This is the confirmed launch date. The exact start time will be announced before launch. The launch plan has no premine or private sale.
+The live launch begins January 1, 2027 at 17:00 UTC, which is noon Eastern. Final checks and the release of the launch file come before mining opens. The launch plan has no premine or private sale.
 
 FACT SHEET
 
@@ -39,7 +39,7 @@ Halving interval: 1,051,200 blocks
 Treasury purpose: Children's books, reading programs and directly related costs
 Treasury control: CS Idea Labs LLC will control the treasury wallet at launch
 Community voting: Planned; not available yet
-Live launch date: January 1, 2027 (confirmed; exact start time to be announced)
+Live launch: January 1, 2027 at 17:00 UTC (noon Eastern); final checks come before mining opens
 Launch plan: No premine or private sale
 Name origin: The "slithy toves" in Lewis Carroll's poem Jabberwocky
 

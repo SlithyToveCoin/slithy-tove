@@ -1,6 +1,6 @@
 {
   "project": "Slithy Tove",
-  "updated": "2026-11-17",
+  "updated": "2026-12-09",
   "pressKit": "https://slithy.io/press-kit/",
   "contact": "support@slithy.io",
   "credit": "Slithy Tove / CS Idea Labs LLC",
@@ -120,15 +120,15 @@
     {
       "file": "slithy-tove-facts.txt",
       "url": "https://slithy.io/press-kit/slithy-tove-facts.txt",
-      "bytes": 3207,
-      "sha256": "22840ea0dee423ba894a9ecbdb75b76a6cf55328ed255a383799aba419a02d20",
+      "bytes": 3237,
+      "sha256": "9d4f62ed504c3f7a4ace2e5d339a9d067a74bde292581235e6256627c04b6b74",
       "caption": "Project descriptions, fact sheet, official links and contact."
     },
     {
       "file": "README.txt",
       "url": "https://slithy.io/press-kit/README.txt",
-      "bytes": 2789,
-      "sha256": "33268abea880b7b4c994c48eeaf285bcabd6aa1ea95fdc1f52a791d016d324d5",
+      "bytes": 2804,
+      "sha256": "9e1dfea4898c1445c770e25740f565a63411bf0c06d6f1fc0d4eef04ade65b44",
       "caption": "File notes, credits, suggested captions and beta notice."
     }
   ]

@@ -131,6 +131,7 @@ internal sealed partial class MainWindow : Window
         _miningSettingsLink.Click += (_, _) => ShowMiningSettings();
         _autoLock.Name = "AutoLockEnabled"; _minutes.Name = "AutoLockMinutes";
         Content = WindowChrome.Wrap(this, BuildLayout(), mainWindow: true);
+        InitializeLaunchCountdown();
         AddHandler(PointerPressedEvent, (_, _) => _lastInput = DateTimeOffset.UtcNow, RoutingStrategies.Tunnel, true);
         AddHandler(KeyDownEvent, (_, _) => _lastInput = DateTimeOffset.UtcNow, RoutingStrategies.Tunnel, true);
         _walletButton.Click += async (_, _) => await Run(_walletName.Length == 0 ? OpenWalletOnLaunch : ManageWallet);
@@ -202,6 +203,7 @@ internal sealed partial class MainWindow : Window
         tag.Children.Add(GetUpdateBadge());
         Grid.SetColumn(tag, 2); header.Children.Add(tag);
         var headerBorder = new Border { Background = Dialogs.Ink, Child = header }; DockPanel.SetDock(headerBorder, Dock.Top); root.Children.Add(headerBorder);
+        var launchCountdown = GetLaunchCountdownBanner(); DockPanel.SetDock(launchCountdown, Dock.Top); root.Children.Add(launchCountdown);
         var updateNotice = GetUpdateNotice(); DockPanel.SetDock(updateNotice, Dock.Top); root.Children.Add(updateNotice);
         var footer = new StackPanel { Spacing = 6, Margin = new Thickness(18, 6, 18, 10) };
         footer.Children.Add(_sync); footer.Children.Add(Dialogs.Text("Beta test coins have no monetary value. Balances will reset before the live launch.", 12));
@@ -333,7 +335,7 @@ internal sealed partial class MainWindow : Window
         if (_settingsError != null) throw new InvalidOperationException(_settingsError);
         using var stream = Assembly.GetExecutingAssembly().GetManifestResourceStream("Slithy.BetaTerms") ?? throw new InvalidOperationException("The bundled beta terms are missing.");
         using var reader = new StreamReader(stream); string terms = await reader.ReadToEndAsync();
-        string version = "1.1:" + Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(terms)));
+        string version = "1.2:" + Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(terms)));
         if (_settings.TermsAcceptedVersion != version)
         {
             if (!await Dialogs.Confirm(this, "Slithy beta terms", terms, "I agree")) { _closing = true; Close(); return; }

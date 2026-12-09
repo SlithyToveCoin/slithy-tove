@@ -50,6 +50,13 @@ namespace Slithy_Tove
                 return;
             }
             // These self-test commands check app behavior without opening a real wallet.
+            if (args.Contains("--self-test-launch-countdown", StringComparer.OrdinalIgnoreCase))
+            {
+                ApplicationConfiguration.Initialize();
+                string? screenshots = args.FirstOrDefault(value => value.StartsWith("--screenshots=", StringComparison.Ordinal))?["--screenshots=".Length..];
+                Environment.ExitCode = LaunchCountdownSelfTest.Run(screenshots) ? 0 : 1;
+                return;
+            }
             if (args.Contains("--self-test-updates", StringComparer.OrdinalIgnoreCase))
             {
                 Environment.ExitCode = UpdateSecuritySelfTest.Run() ? 0 : 1;

@@ -10,11 +10,17 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css?v=20260907-site-copy">
   <script src="/site.js?v=20260907-site-copy" defer></script>
+  <link rel="stylesheet" href="/launch-countdown.css?v=20261209">
+  <script src="/launch-countdown.js?v=20261209" defer></script>
 </head>
 <body>
-  <div class="launch-banner" role="status">
-    <strong>Live network launches January 1, 2027.</strong>
-    <span>Public beta testing is open. Test coins have no market value. Wallets and balances will reset before the live launch. <a href="/downloads.html">Download the beta</a>.</span>
+  <div class="launch-banner" aria-label="Live network launch">
+    <div class="launch-details">
+      <strong>Live launch: <time datetime="2027-01-01T17:00:00Z">January 1, 2027 at 17:00 UTC</time></strong>
+      <span class="launch-local-time" data-launch-local-time hidden></span>
+    </div>
+    <div class="launch-countdown" data-launch-countdown role="timer" aria-live="off" hidden></div>
+    <span class="launch-beta-note">Public beta testing is open. Test coins have no market value. Wallets and balances will reset before the live launch. <a href="/downloads.html">Download the beta</a>.</span>
   </div>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
@@ -145,7 +151,7 @@
 
       <section>
         <h2>11. Roadmap</h2>
-        <p>The live network launches on January 1, 2027. This is the confirmed launch date. The exact start time will be announced before launch. Public beta testing covers the Windows and Linux desktop wallets, their local miners and signed updates. The test chain and balances will reset before the live launch.</p>
+        <p>The live launch begins January 1, 2027 at 17:00 UTC, which is noon Eastern. Final checks and the release of the launch file come before mining opens. Public beta testing covers the Windows and Linux desktop wallets, their local miners and signed updates. The test chain and balances will reset before the live launch.</p>
         <p>Before launch, testing covers wallet recovery and the required treasury payment. The final releases must agree on the same starting block. Downloads and network details will be published before mining opens.</p>
         <p>After launch, work will continue on reliable node connections and signed releases for Windows and Linux. Treasury reporting should follow the public chain, with grant notes added as funds are spent on literacy work.</p>
         <p>The current reward schedule halves until rounding brings the subsidy to zero. There is no continuing tail subsidy in the code. Community voting rules and changes to treasury custody need public discussion. Mining performance and the conditions for a future foundation also remain open questions. Decisions must be published before they become final policy. This roadmap makes no promise about price, adoption or exchange listings.</p>

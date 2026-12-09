@@ -116,6 +116,7 @@ public partial class Form1 : Form
                 await CheckForUpdatesAsync(showCurrentMessage: false);
         };
         InitializeUpdateNotice();
+        InitializeLaunchCountdown();
         LoadSettingsIntoControls();
         ApplyCozyStyling();
     }

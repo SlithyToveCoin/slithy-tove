@@ -11,7 +11,7 @@ test('every main website page states the confirmed launch date', () => {
   assert.equal(pages.length, 15);
   for (const name of pages) {
     const html = read('site/' + name);
-    assert.ok(html.includes('Live network launches January 1, 2027.'), name);
+    assert.ok(html.includes('January 1, 2027 at 17:00 UTC'), name);
     assert.doesNotMatch(html, oldDate, name);
     assert.doesNotMatch(html, /Live network target|Testing may delay that date|Testing may require that date to change/i, name);
   }
@@ -29,12 +29,12 @@ test('press kit descriptions and fact sheet agree', () => {
 test('website and bundled terms carry the same dated revision', () => {
   const web = read('site/terms.html');
   const offline = read('licenses/BETA-TERMS.txt');
-  const sentence = 'The live network launches on January 1, 2027. The exact start time will be announced before launch.';
+  const sentence = 'The live launch begins January 1, 2027 at 17:00 UTC, which is noon Eastern. Final checks and the release of the launch file come before mining opens.';
   assert.ok(web.includes(sentence));
   assert.ok(offline.includes(sentence));
-  assert.ok(web.includes('Version 1.1 &middot; Effective November 17, 2026'));
-  assert.ok(offline.includes('Terms version: 1.1'));
-  assert.ok(offline.includes('Version 1.1  |  Effective November 17, 2026'));
+  assert.ok(web.includes('Version 1.2 &middot; Effective December 9, 2026'));
+  assert.ok(offline.includes('Terms version: 1.2'));
+  assert.ok(offline.includes('Version 1.2  |  Effective December 9, 2026'));
 });
 
 test('launch copy preserves the test-network reset warning', () => {

@@ -11,11 +11,17 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css?v=20260907-site-copy">
   <script src="/site.js?v=20260907-site-copy" defer></script>
+  <link rel="stylesheet" href="/launch-countdown.css?v=20261209">
+  <script src="/launch-countdown.js?v=20261209" defer></script>
 </head>
 <body>
-  <div class="launch-banner" role="status">
-    <strong>Live network launches January 1, 2027.</strong>
-    <span>Public beta testing is open. Test coins have no market value. Wallets and balances will reset before the live launch. <a href="/downloads.html">Download the beta</a>.</span>
+  <div class="launch-banner" aria-label="Live network launch">
+    <div class="launch-details">
+      <strong>Live launch: <time datetime="2027-01-01T17:00:00Z">January 1, 2027 at 17:00 UTC</time></strong>
+      <span class="launch-local-time" data-launch-local-time hidden></span>
+    </div>
+    <div class="launch-countdown" data-launch-countdown role="timer" aria-live="off" hidden></div>
+    <span class="launch-beta-note">Public beta testing is open. Test coins have no market value. Wallets and balances will reset before the live launch. <a href="/downloads.html">Download the beta</a>.</span>
   </div>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">

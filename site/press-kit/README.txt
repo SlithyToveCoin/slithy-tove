@@ -57,6 +57,6 @@ BETA NOTICE
 
 Slithy Tove is in public beta on a test network. Test coins have no market value. The test chain and balances will reset before the live launch, and testers should expect to create new wallets. Test coins do not convert into live coins.
 
-The live network launches on January 1, 2027. This is the confirmed launch date. The exact start time will be announced before launch.
+The live launch begins January 1, 2027 at 17:00 UTC, which is noon Eastern. Final checks and the release of the launch file come before mining opens.
 
 Copyright 2026 CS Idea Labs LLC.

@@ -10,11 +10,17 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css?v=20260907-site-copy">
   <script src="/site.js?v=20260907-site-copy" defer></script>
+  <link rel="stylesheet" href="/launch-countdown.css?v=20261209">
+  <script src="/launch-countdown.js?v=20261209" defer></script>
 </head>
 <body>
-  <div class="launch-banner" role="status">
-    <strong>Live network launches January 1, 2027.</strong>
-    <span>Public beta testing is open. Test coins have no market value. Wallets and balances will reset before the live launch. <a href="/downloads.html">Download the beta</a>.</span>
+  <div class="launch-banner" aria-label="Live network launch">
+    <div class="launch-details">
+      <strong>Live launch: <time datetime="2027-01-01T17:00:00Z">January 1, 2027 at 17:00 UTC</time></strong>
+      <span class="launch-local-time" data-launch-local-time hidden></span>
+    </div>
+    <div class="launch-countdown" data-launch-countdown role="timer" aria-live="off" hidden></div>
+    <span class="launch-beta-note">Public beta testing is open. Test coins have no market value. Wallets and balances will reset before the live launch. <a href="/downloads.html">Download the beta</a>.</span>
   </div>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
@@ -40,7 +46,7 @@
       <p class="eyebrow">Terms of use</p>
       <h1>Using Slithy during beta</h1>
       <p class="lede">Please read this before testing the wallet or miner. Slithy is experimental software. The test coins will reset before launch, and mining uses your computer's resources.</p>
-      <p class="paper-meta">Version 1.1 &middot; Effective November 17, 2026</p>
+      <p class="paper-meta">Version 1.2 &middot; Effective December 9, 2026</p>
     </section>
     <article class="paper-body">
       <section>
@@ -52,7 +58,7 @@
         <h2>2. Test coins and resets</h2>
         <p>The current downloads connect to a test network. Test SLTHY has no market value and must not be bought or sold. Test balances do not convert into live-network coins or give you a claim to future coins.</p>
         <p>The test chain and wallets will reset before the live launch. Further resets may be needed during beta. A reset can remove test balances and transaction history from the active network. Old wallet files may remain on your computer and may not work with a replacement network.</p>
-        <p>The live network launches on January 1, 2027. The exact start time will be announced before launch.</p>
+        <p>The live launch begins January 1, 2027 at 17:00 UTC, which is noon Eastern. Final checks and the release of the launch file come before mining opens.</p>
       </section>
       <section>
         <h2>3. Mining uses your computer</h2>
