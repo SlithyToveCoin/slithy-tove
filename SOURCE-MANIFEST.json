@@ -12929,7 +12929,7 @@
   },
   {
     "path": "tests/security/core-mining-integration.py",
-    "sha256": "085a77edf0ade4452b128e391f4ba37c0307a376f3ef34a22379eba285724a38"
+    "sha256": "a4679c116602e0a611bb36c38928d3bc9f485d7ad9dadb9b177c37dee944f65c"
   },
   {
     "path": "tests/security/linux-common-test.sh",

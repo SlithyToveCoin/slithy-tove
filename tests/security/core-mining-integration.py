@@ -348,6 +348,10 @@ def recovery_test(node, helper, root, binaries, menu):
         for name in ("slithy", "slithy-common.sh", "slithy-network.json"):
             shutil.copy2(menu.parent / name, tools / name)
         terms = Path(__file__).resolve().parents[2] / "licenses/BETA-TERMS.txt"
+        terms_version = next((line.removeprefix("Terms version: ").strip()
+                              for line in terms.read_text(encoding="utf-8-sig").splitlines()
+                              if line.startswith("Terms version: ")), "")
+        assert terms_version, "The recovery fixture has no bundled terms version"
         shutil.copy2(terms, tools / "slithy-terms.txt")
         menu = tools / "slithy"
         user, rpc_password = node.cookie.split(":", 1)
@@ -360,7 +364,7 @@ def recovery_test(node, helper, root, binaries, menu):
         agreement = home / "agreement"
         agreement.mkdir(mode=0o700)
         record = agreement / "terms-acceptance.json"
-        record.write_text(json.dumps({"version": "1.1", "sha256": hashlib.sha256(terms.read_bytes()).hexdigest(),
+        record.write_text(json.dumps({"version": terms_version, "sha256": hashlib.sha256(terms.read_bytes()).hexdigest(),
             "acceptedUtc": datetime.datetime.now(datetime.timezone.utc).isoformat()}))
         record.chmod(0o600)
         env = os.environ | {"HOME": str(home), "SLITHY_BIN_DIR": str(tools), "SLITHY_CHAIN": "regtest",
