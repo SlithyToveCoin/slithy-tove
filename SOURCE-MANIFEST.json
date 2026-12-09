@@ -12249,7 +12249,7 @@
   },
   {
     "path": "installer/SlithyTove.iss",
-    "sha256": "86534a76994fe250d11ba703b1b215f182bb706052403413c815a067cc352c9f"
+    "sha256": "c8bd00c0b9d59321e06837f75a986d915d3e43b5fc01c65aadcf1305b375051e"
   },
   {
     "path": "installer/WEB-INSTALLER.md",
@@ -12302,6 +12302,10 @@
   {
     "path": "installer/runtime-files-0.1.48.iss",
     "sha256": "0583daf72385d8d262f1b9824b7cc4392eafbb0c927ffa252e50f51713864663"
+  },
+  {
+    "path": "installer/runtime-files-0.1.51.iss",
+    "sha256": "32d3d67490da9a19559bf275a90e1343ff3f93d2ee43d848ae641a7a695b7d1c"
   },
   {
     "path": "licenses/Avalonia-LICENSE.txt",
@@ -12809,7 +12813,7 @@
   },
   {
     "path": "tests/installer/README.md",
-    "sha256": "7c270ad63ae134c879ce2334777fcffe3706f0a70c47f7a13606955dc83d2dc9"
+    "sha256": "71b56d356e1b9ae98572394367a3871d41dd94a91f17650bdc6d3b3ca13db649"
   },
   {
     "path": "tests/installer/Test-InstalledWalletTransactions.ps1",
@@ -12821,7 +12825,7 @@
   },
   {
     "path": "tests/installer/Test-RuntimeCleanup.ps1",
-    "sha256": "a67e440b6924d4ebe8950e302e7e993b217ed23ebfc2e48da26a71aaa1854339"
+    "sha256": "33eb3ddd2a83bb349ef61da63a0356e51fb848ac5f544b7ed5deb5566db8136c"
   },
   {
     "path": "tests/linux-desktop-maintenance/LinuxDesktopMaintenance.Tests.csproj",

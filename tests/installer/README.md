@@ -25,5 +25,7 @@ fixture does not register an application, create shortcuts or start Slithy.
 It prints the evidence directory when it finishes.
 
 `installer/runtime-files-0.1.48.iss` lists exact paths and SHA256 hashes from
-the 0.1.48 runtime. Each entry is excluded at compile time if the new payload
-contains that path. Do not replace the list with wildcard deletion.
+the 0.1.48 runtime. `installer/runtime-files-0.1.51.iss` covers the versioned
+diagnostic DLL replaced by the .NET 10.0.15 update. Each entry is excluded at
+compile time if the new payload contains that path. Modified files stay in
+place. Do not replace these lists with wildcard deletion.

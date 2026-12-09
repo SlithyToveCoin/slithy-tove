@@ -12,7 +12,8 @@ if (-not $Compiler) {
 }
 if (-not $Compiler) { throw 'Install Inno Setup 6 or pass -Compiler.' }
 $source = Join-Path $root 'installer/RuntimeCleanup.iss'
-$manifest = Get-Content -LiteralPath (Join-Path $root 'installer/runtime-files-0.1.48.iss')
+$manifests = @('installer/runtime-files-0.1.48.iss', 'installer/runtime-files-0.1.51.iss')
+$manifest = foreach ($file in $manifests) { Get-Content -LiteralPath (Join-Path $root $file) }
 $entries = @($manifest | Where-Object { $_ -match '^RemovePriorRuntimeFile\(' })
 if ($entries.Count -eq 0) { throw 'Missing obsolete-runtime file list.' }
 $paths = [Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase)
@@ -33,7 +34,7 @@ function Test-PayloadOmission([string]$PayloadPath, [string]$Label) {
     $expanded = Join-Path $work ($Label + '-expanded.iss')
     $preprocessor = Join-Path $work ($Label + '-preprocess.iss')
     $inputText = '#define PublishDir "' + [IO.Path]::GetFullPath($PayloadPath) + '"' + "`n" +
-        '#include "' + (Join-Path $root 'installer/runtime-files-0.1.48.iss') + '"' + "`n" +
+        (($manifests | ForEach-Object { '#include "' + (Join-Path $root $_) + '"' }) -join "`n") + "`n" +
         '#call SaveToFile("' + $expanded + '")' + "`n"
     [IO.File]::WriteAllText($preprocessor, $inputText)
     & $Compiler '/$c-' $preprocessor *> (Join-Path $work ($Label + '-preprocess.log'))
@@ -49,9 +50,11 @@ function Test-PayloadOmission([string]$PayloadPath, [string]$Label) {
 }
 $futurePayload = Join-Path $work 'future-payload'
 New-Item -ItemType Directory -Path $futurePayload | Out-Null
-$futureFile = Join-Path $futurePayload $rows[0].Path
-New-Item -ItemType Directory -Path (Split-Path -Parent $futureFile) -Force | Out-Null
-[IO.File]::WriteAllText($futureFile, 'A runtime reintroduced by a future build')
+foreach ($row in $rows) {
+    $futureFile = Join-Path $futurePayload $row.Path
+    New-Item -ItemType Directory -Path (Split-Path -Parent $futureFile) -Force | Out-Null
+    [IO.File]::WriteAllText($futureFile, 'A runtime reintroduced by a future build')
+}
 Test-PayloadOmission $futurePayload 'future'
 if ($CurrentPayload) { Test-PayloadOmission $CurrentPayload 'current' }
 $ancestor = Get-Item -LiteralPath $app

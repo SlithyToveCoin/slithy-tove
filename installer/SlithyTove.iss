@@ -90,6 +90,7 @@ begin
   { Do this after the new files are in place, never before an attempted install. }
   if CurStep = ssPostInstall then begin
     #include "runtime-files-0.1.48.iss"
+    #include "runtime-files-0.1.51.iss"
   end;
 end;
 
