@@ -67,6 +67,7 @@ jobs:
           build/linux-gui/slithy-desktop --self-test
           build/linux-gui/slithy-desktop --integration-test
           build/linux-gui/slithy-desktop --update-test
+          build/linux-gui/slithy-desktop --launch-countdown-test --screenshots "$PWD/build/countdown-screenshots"
           build/linux-gui/slithy-desktop --ui-test --screenshots "$PWD/build/gui-screenshots"
           build/linux-gui/slithy-desktop --installer-ui-test --screenshots "$PWD/build/installer-screenshots"
           dotnet run --project tests/wallet-features/WalletFeatures.Tests.csproj -c Release
@@ -113,6 +114,8 @@ jobs:
         run: |
           dotnet build 'Desktop/Slithy Tove/Slithy Tove.sln' -c Release
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          dotnet run --project 'Desktop/Slithy Tove/Slithy Tove/Slithy Tove.csproj' -c Release --no-build -- --self-test-launch-countdown
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           dotnet run --project tests/security/Slithy.SecurityTests.csproj
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           dotnet run --project tests/security/windows-runtime/WindowsRuntimeTests.csproj -c Release
@@ -148,4 +151,6 @@ jobs:
           dotnet build installer/WebInstaller/WebInstaller.csproj -c Release
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           dotnet run --project tests/installer/InstallerTests.csproj -c Release
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          pwsh -NoProfile -File tests/installer/Test-RuntimeCleanup.ps1
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

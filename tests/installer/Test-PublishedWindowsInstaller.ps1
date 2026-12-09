@@ -16,12 +16,12 @@ param(
 
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
-$version = '0.1.51'
-$sourceCommit = 'fc88ecf0101e4d20f0133f844e5ff5719cf47b0c'
+$version = '0.1.52'
+$sourceCommit = '44d4e52114e4d1208d878f78c32cc38231c00dd6'
 $productVersion = "$version+$sourceCommit"
-$installerUri = 'https://slithy.io/downloads/windows/Slithy-Tove-Setup-0.1.51.exe'
-$installerHash = '2f2099d9b91b93ce8a4be6f3515e9454f1a7b48b7e4121d5024350cd8ce3ed9a'
-$assemblyHash = '17121bb8560c1f408fff070d6f03af412186e9fea5fddc8ffc492854e28f3096'
+$installerUri = 'https://slithy.io/downloads/windows/Slithy-Tove-Setup-0.1.52.exe'
+$installerHash = '28134cb8d951ac65e90d8a8582e85c3e2d45239555bf4e238112b4ec36f34858'
+$assemblyHash = '3676dc554e46fdaa0fa541c2521745dc72e4d69a9ee0acf5f152418a18144f5c'
 $appId = '{B6358ED9-8389-4851-85D2-76236D2D1FCB}_is1'
 $uninstallRoot = 'Software\Microsoft\Windows\CurrentVersion\Uninstall'
 
@@ -216,7 +216,7 @@ function Check-Canaries($Before) {
 }
 
 try {
-    $installer = Join-Path $resultsRoot 'Slithy-Tove-Setup-0.1.51.exe'
+    $installer = Join-Path $resultsRoot 'Slithy-Tove-Setup-0.1.52.exe'
     $handler = [Net.Http.HttpClientHandler]::new()
     $handler.AllowAutoRedirect = $false
     $client = [Net.Http.HttpClient]::new($handler)
@@ -319,7 +319,7 @@ public static class SlithyInstallerWindowProbe {
     Assert-Check (-not (Test-Path -LiteralPath (Join-Path $profileRoot 'terms-acceptance.json'))) 'Declining unexpectedly saved an agreement.'
     Pass 'Installed GUI opens terms, starts no node before agreement, and exits on decline'
 
-    foreach ($test in @('updates', 'wallet-restore', 'wallet-rpc', 'mining-rpc', 'seed-wallet')) {
+    foreach ($test in @('updates', 'wallet-restore', 'wallet-rpc', 'mining-rpc', 'seed-wallet', 'launch-countdown')) {
         Run-Program $app @('--self-test-' + $test) ('self-test-' + $test)
         Pass "Installed application self-test: $test"
     }

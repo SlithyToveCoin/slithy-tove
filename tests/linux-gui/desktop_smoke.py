@@ -328,9 +328,9 @@ class Suite:
         self.passed("bundled native node runtime dependencies")
         fixture_env = dict(env, HTTP_PROXY="http://127.0.0.1:1", HTTPS_PROXY="http://127.0.0.1:1",
                            NO_PROXY="127.0.0.1,localhost")
-        for flag in ("--self-test", "--integration-test", "--update-test", "--ui-test", "--installer-ui-test"):
+        for flag in ("--self-test", "--integration-test", "--update-test", "--launch-countdown-test", "--ui-test", "--installer-ui-test"):
             command = [str(app), flag]
-            if flag in ("--ui-test", "--installer-ui-test"):
+            if flag in ("--launch-countdown-test", "--ui-test", "--installer-ui-test"):
                 command += ["--screenshots", str(self.output / (flag[2:] + "-fixtures"))]
             result = run(command, fixture_env, timeout=600 if flag == "--integration-test" else 180)
             (self.output / (flag[2:] + ".log")).write_text(result.stdout + result.stderr)
