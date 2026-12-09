@@ -201,7 +201,13 @@ internal static class UiSelfTest
                     if (!link.IsVisible || link.Bounds.Width < 180 || position.X < 0 || position.Y < 0 ||
                         position.X + link.Bounds.Width > homeScroll.Viewport.Width + 1 || position.Y + link.Bounds.Height > homeScroll.Viewport.Height + 1 ||
                         label.Bounds.Width > link.Bounds.Width || label.Bounds.Height > link.Bounds.Height)
-                        throw new InvalidOperationException("The Home mining shortcut must fit and remain visible without scrolling.");
+                    {
+                        using var frame = window.CaptureRenderedFrame();
+                        frame?.Save(Path.Combine(output, $"linux-{width}-mining-shortcut-overflow.png"));
+                        throw new InvalidOperationException($"The Home mining shortcut must fit and remain visible without scrolling. " +
+                            $"Window {window.Width}x{window.Height}, active={active}, viewport={homeScroll.Viewport}, " +
+                            $"position={position}, link={link.Bounds.Size}, text={label.Bounds.Size}.");
+                    }
                     object? originalToggle = toggle.Content;
                     if (activation == "mouse")
                     {

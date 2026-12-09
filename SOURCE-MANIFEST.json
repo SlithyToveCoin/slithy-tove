@@ -401,7 +401,7 @@
   },
   {
     "path": "Desktop/Slithy.Linux/MainWindow.cs",
-    "sha256": "8e777528ed9a324e8b8323539b8b022660e116d7354ad6552c7333c1e10ebf8f"
+    "sha256": "ce4997b79ebbd50115e709b3750c18dcda006246b1e5c814224f194ee2fc4d6c"
   },
   {
     "path": "Desktop/Slithy.Linux/Program.cs",
@@ -417,7 +417,7 @@
   },
   {
     "path": "Desktop/Slithy.Linux/UiSelfTest.cs",
-    "sha256": "ba63525e6575f503d43167d686adab00b3630b4336b571262f433d25a25d741f"
+    "sha256": "091ecdb0ffe6d7397534d2f7e2ab15501943eef4b13bd10e2fd5f63bf955d479"
   },
   {
     "path": "Desktop/Slithy.Linux/UiWalletSelfTest.cs",

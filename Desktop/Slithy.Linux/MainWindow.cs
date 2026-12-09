@@ -222,7 +222,7 @@ internal sealed partial class MainWindow : Window
 
     private Control Home()
     {
-        var page = new StackPanel { Spacing = 12, Margin = new Thickness(16) };
+        var page = new StackPanel { Spacing = 12, Margin = new Thickness(16, 12) };
         page.Children.Add(new Border { Background = Dialogs.Paper, CornerRadius = new CornerRadius(12), Padding = new Thickness(16, 12), Child = _status });
         var grid = new Grid { ColumnDefinitions = new ColumnDefinitions("3*,2*"), ColumnSpacing = 12 };
         var walletHeading = new Grid { ColumnDefinitions = new ColumnDefinitions("*,Auto,Auto"), ColumnSpacing = 8 };
@@ -239,7 +239,7 @@ internal sealed partial class MainWindow : Window
         payments.Children.Add(_sendButton); Grid.SetColumn(_receiveButton, 1); payments.Children.Add(_receiveButton);
         money.Children.Add(payments);
         grid.Children.Add(Card(null, money));
-        var mine = new StackPanel { Spacing = 10 };
+        var mine = new StackPanel { Spacing = 8 };
         mine.Children.Add(_miningTitle); mine.Children.Add(_miningStatus); mine.Children.Add(_custom);
         mine.Children.Add(_miningAddress); mine.Children.Add(_miningButton);
         mine.Children.Add(_miningSettingsLink);
