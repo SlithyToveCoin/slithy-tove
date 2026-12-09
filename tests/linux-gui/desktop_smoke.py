@@ -23,7 +23,7 @@ import time
 import urllib.request
 import zlib
 
-ARCHIVE_SHA256 = "ad1facd5dc551c5e2b9fc143ac53b2a065b8ae355ef325815083ec6b7cceef1b"
+ARCHIVE_SHA256 = "d46fe30f67cee8185467026e4b4bb598fa8507af8c5595e91876dc751fe1800e"
 TITLE = "Slithy Tove | Linux GUI beta"
 _X_ERRORS = []
 _X_ERROR_HANDLER = c.CFUNCTYPE(c.c_int, c.c_void_p, c.c_void_p)(lambda display, error: _X_ERRORS.append("X11 request failed") or 0)
