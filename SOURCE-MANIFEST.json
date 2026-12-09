@@ -12841,7 +12841,7 @@
   },
   {
     "path": "tests/linux-gui/desktop_smoke.py",
-    "sha256": "d5fa3d87290877581b62bbb882c54046db9d893beb0be13fab3d0c0cd14a0c05"
+    "sha256": "cbae57647600cf3900cbfcd04e9f661a78b2a3f5267eaf6bcc2ff9e34856ac77"
   },
   {
     "path": "tests/linux-gui/graphical_install_smoke.py",

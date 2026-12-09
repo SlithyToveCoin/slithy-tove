@@ -470,7 +470,7 @@ class Suite:
             password = secrets.token_hex(12)
             for name in ("DesktopAlpha", "DesktopBeta"):
                 rpc("createwallet", [name, False, False, password])
-            x.click(window, 410, 288)
+            x.click(window, 410, 324)
             picker = x.window("Open wallet")
             x.click(picker, 240, 132)
             x.screenshot(self.output / "wallet-dropdown.png")
@@ -488,7 +488,7 @@ class Suite:
                 width, _, pixels = x.pixels(window)
                 gold = bytes.fromhex("ede0bd")
                 matches = sum(pixels[(py * width + px) * 3:(py * width + px) * 3 + 3] == gold
-                              for py in range(277, 282) for px in range(385, 445))
+                              for py in range(313, 318) for px in range(385, 445))
                 return matches >= 240
             wait_for(wallet_controls_ready, "enabled wallet controls after refresh", timeout=30)
             x.screenshot(self.output / "wallet-open.png", window)
