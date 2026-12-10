@@ -12437,7 +12437,7 @@
   },
   {
     "path": "site/downloads/SHA256SUMS.txt",
-    "sha256": "a6fe3982290cdfc1b6fe48fa6d831f255512f55e8b629ca185da682f15aaf08a"
+    "sha256": "c122de125a6c336e0b6673020dfa3aa15062ef706e2c284304427c030e6e067f"
   },
   {
     "path": "site/downloads/linux/Slithy-Tove-Linux-0.1.51-testnet-manifest.json",
@@ -12500,6 +12500,14 @@
     "sha256": "0d139071e49f8fe18c8ded6a31aba751b0d022e00656f73aac18b68881649f8c"
   },
   {
+    "path": "site/downloads/linux/Slithy-Tove-Linux-GUI-0.1.52-beta.1-manifest.json",
+    "sha256": "e1d089b8fe547dcd60b8a4c5c4759e38ce4ec42eba0a2b867b92dc23565a8de9"
+  },
+  {
+    "path": "site/downloads/linux/Slithy-Tove-Linux-GUI-0.1.52-beta.1-x64.tar.gz.sha256",
+    "sha256": "b112a3972cc227b6d113f29aa28cb702e571ffae9a1e2d87bbd7950b0b899670"
+  },
+  {
     "path": "site/downloads/source/Slithy-Tove-0.1.47-source.tar.gz.sha256",
     "sha256": "2be917917a0e1d91e3aa119649a30faf0d224b986b9206d4a1203e95c81b7afa"
   },
@@ -12518,6 +12526,10 @@
   {
     "path": "site/downloads/source/Slithy-Tove-0.1.51-source.tar.gz.sha256",
     "sha256": "bf381f75a3b2e19a357d41dd434514de74105c3bffcd0dae95eadcc1db9d8e45"
+  },
+  {
+    "path": "site/downloads/source/Slithy-Tove-0.1.52-source.tar.gz.sha256",
+    "sha256": "9f6a8548603fa42b906f141135dad68572317f6f5104344e82c4351da4cb9ead"
   },
   {
     "path": "site/downloads/windows/Slithy-Tove-0.1.45-manifest.json",
@@ -12548,6 +12560,10 @@
     "sha256": "0e91ae87fc356388d8e3c40d9d25cfeddc9aee38563c52ff09ba3faf5f2d5925"
   },
   {
+    "path": "site/downloads/windows/Slithy-Tove-0.1.52-manifest.json",
+    "sha256": "4919e83578618f23a8a67e401649f3d1c9c6457f4c1c7fb6dd4ebdbe04507669"
+  },
+  {
     "path": "site/downloads/windows/Slithy-Tove-Setup-0.1.48.exe.sha256",
     "sha256": "8f505048ea1857bb4284ac3209b8809e2f7e0d1a496ada6f658233120f7306fc"
   },
@@ -12562,6 +12578,10 @@
   {
     "path": "site/downloads/windows/Slithy-Tove-Setup-0.1.51.exe.sha256",
     "sha256": "50b201c7289b02db74a3bdbd39ab01e7094f900e41e9e4a1dd28176437e063db"
+  },
+  {
+    "path": "site/downloads/windows/Slithy-Tove-Setup-0.1.52.exe.sha256",
+    "sha256": "200be6de0075c9d271c4f9cbd6fa8dd2262bd87c46386b507fc8b293c5c05ea7"
   },
   {
     "path": "site/downloads/windows/Slithy-Tove-Web-Setup-20261104.exe.sha256",
@@ -12765,7 +12785,7 @@
   },
   {
     "path": "site/updates/linux-gui-x64/beta-20260909/stable.json",
-    "sha256": "279ce78613b0c6f1bcc5bea07fba51f167626d08ff4e06a6a2893a838f3ef1a9"
+    "sha256": "e1d089b8fe547dcd60b8a4c5c4759e38ce4ec42eba0a2b867b92dc23565a8de9"
   },
   {
     "path": "site/updates/linux-x64/beta-20260909/stable.json",
@@ -12781,11 +12801,11 @@
   },
   {
     "path": "site/updates/windows/installer/stable.json",
-    "sha256": "0e91ae87fc356388d8e3c40d9d25cfeddc9aee38563c52ff09ba3faf5f2d5925"
+    "sha256": "4919e83578618f23a8a67e401649f3d1c9c6457f4c1c7fb6dd4ebdbe04507669"
   },
   {
     "path": "site/updates/windows/stable.json",
-    "sha256": "0e91ae87fc356388d8e3c40d9d25cfeddc9aee38563c52ff09ba3faf5f2d5925"
+    "sha256": "4919e83578618f23a8a67e401649f3d1c9c6457f4c1c7fb6dd4ebdbe04507669"
   },
   {
     "path": "site/whitepaper.html",
