@@ -116,6 +116,8 @@ try {
 
     $height = [long](Invoke-Node 'getblockcount')
     $payment = Invoke-Node 'sendtoaddress' @($receiverAddress, '1.0') -Wallet 'sender'
+    # The receiver's mempool callback can still be queued after the send returns.
+    Invoke-Node 'syncwithvalidationinterfacequeue' | Out-Null
     $pending = Invoke-Node 'getbalances' -Wallet 'receiver' | ConvertFrom-Json
     Check ([long](Invoke-Node 'getblockcount') -eq $height -and [decimal]$pending.mine.untrusted_pending -eq 1) 'An incoming payment appears at the same block height without a rescan.'
     Invoke-Node 'generatetoaddress' @('1', $senderAddress) | Out-Null
@@ -125,6 +127,8 @@ try {
     Check ([decimal]$confirmed.mine.trusted -eq 1 -and [decimal]$confirmed.mine.untrusted_pending -eq 0 -and $transaction.confirmations -eq 1) 'The payment confirms and the balance updates without a rescan.'
 
     Invoke-Node 'invalidateblock' @($tip) | Out-Null
+    # Block disconnection and the payment's return to the mempool notify the wallet separately.
+    Invoke-Node 'syncwithvalidationinterfacequeue' | Out-Null
     $reverted = Invoke-Node 'getbalances' -Wallet 'receiver' | ConvertFrom-Json
     $transaction = Invoke-Node 'gettransaction' @($payment) -Wallet 'receiver' | ConvertFrom-Json
     Check ([long](Invoke-Node 'getblockcount') -eq $height -and [decimal]$reverted.mine.trusted -eq 0 -and [decimal]$reverted.mine.untrusted_pending -eq 1 -and $transaction.confirmations -eq 0) 'Disconnecting the disposable tip reverses confirmation and updates the balance.'

@@ -12893,7 +12893,7 @@
   },
   {
     "path": "tests/mining-status-ui/native-balance-tracking.ps1",
-    "sha256": "a02f03baf42c54ae83f840882e9391a431b32e83a3c66a394136d7b336e0b173"
+    "sha256": "6a934a47446db3f5f3877f0d988d4625b6f68a119a7153e1324e4631ee3eb44b"
   },
   {
     "path": "tests/node-startup-ui/NodeStartupUiTests.csproj",
